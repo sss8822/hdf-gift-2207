@@ -1,0 +1,124 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>لحذوفتي</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--r:#B3202A;--w:#6E0E1C;--c:#F6EEDC;--t:#8B1A25}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--w);font-family:Amiri,'Times New Roman',serif}
+.pg{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.pg.on{display:flex;animation:fi .7s}
+@keyframes fi{from{opacity:0}}
+.gin{background:repeating-linear-gradient(90deg,rgba(179,32,42,.55) 0 24px,transparent 24px 48px),repeating-linear-gradient(0deg,rgba(179,32,42,.55) 0 24px,transparent 24px 48px),#F3E9D2}
+.dam{background:radial-gradient(circle,#8E1D2E 3px,transparent 4px) 0 0/22px 22px,radial-gradient(circle,#8E1D2E 3px,transparent 4px) 11px 11px/22px 22px,#6E0E1C}
+.wood{position:absolute;left:0;right:0;bottom:0;height:12%;background:repeating-linear-gradient(90deg,#4A2418 0 58px,#3A1B11 58px 60px)}
+.lace{position:absolute;left:0;right:0;top:0;height:16px;background:radial-gradient(circle at 10px 0,transparent 7px,#fff 8px) 0 0/20px 16px repeat-x}
+.lace.b{top:auto;bottom:0;transform:scaleY(-1)}
+.paper{position:relative;background:var(--c);color:var(--t);text-align:center;padding:30px 22px;box-shadow:0 8px 22px rgba(0,0,0,.45);outline:2px dashed #C9919A;outline-offset:-10px;max-width:92vw}
+h1,h2{font-family:'Aref Ruqaa',serif;margin:0;font-weight:700}
+.fl{position:absolute;pointer-events:none;filter:drop-shadow(2px 4px 4px rgba(0,0,0,.35))}
+.hint{font-size:15px;opacity:.85;margin-top:14px}
+.hb{background:none;border:0;padding:0;width:62px;height:62px;cursor:pointer;animation:bt 1.3s ease-in-out infinite;position:relative;z-index:3;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
+@keyframes bt{50%{transform:scale(1.14)}}
+.hb svg{width:100%;height:100%}
+.bt{font:700 21px 'Aref Ruqaa',serif;color:var(--t);background:#E8DCC3;border:2px solid var(--t);box-shadow:inset 0 0 0 3px #E8DCC3,inset 0 0 0 4px var(--t);padding:9px 30px;margin:6px;cursor:pointer}
+.env{position:relative;width:min(78vw,330px);aspect-ratio:1.5;background:#E6D9BC;box-shadow:0 10px 24px rgba(0,0,0,.5);cursor:pointer;animation:fl 2.6s ease-in-out infinite alternate;z-index:2}
+@keyframes fl{to{transform:translateY(-9px) rotate(-1deg)}}
+.env::before{content:"";position:absolute;inset:0;background:var(--c);clip-path:polygon(0 0,100% 0,50% 60%);filter:drop-shadow(0 2px 2px #0006)}
+.seal{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-30px 0 0 -24px;border-radius:50%;background:#A5121E;color:var(--c);display:grid;place-items:center;font-size:22px;box-shadow:0 2px 5px #0008,inset 0 0 0 3px #8F0E19}
+.cap{color:#F3E1D6;font-size:18px;margin-bottom:22px;z-index:2;text-align:center}
+#lt{display:none;width:min(90vw,450px);z-index:2}
+#lt.on{display:block;animation:rise .9s}
+@keyframes rise{from{opacity:0;transform:translateY(60px) scale(.9)}}
+#lt .tx{max-height:55vh;overflow:auto;text-align:right;font-size:17.5px;line-height:2;padding:0 4px}
+#lt h2{font-size:28px;margin-bottom:8px}
+.strips{display:flex;gap:3vw;direction:ltr;margin:12px 0}
+.strip{position:relative;width:min(45vw,calc(60vh*.514));aspect-ratio:533/1036}
+.strip.l{transform:rotate(-4deg)}.strip.r{transform:rotate(4deg) translateY(10px)}
+.clip{position:absolute;inset:0;overflow:hidden}
+.strip>.fr{position:absolute;inset:0;width:100%;height:100%;z-index:2}
+.reel{position:absolute;left:16.1%;width:63.6%;top:2.41%}
+.reel img{position:absolute;left:0;width:100%;object-fit:cover}
+.dn{animation:dn linear infinite}.up{animation:up linear infinite}
+@keyframes dn{from{transform:translateY(-50%)}to{transform:none}}
+@keyframes up{to{transform:translateY(-50%)}}
+.rope{width:2px;height:44px;background:#E6D8BE;z-index:2}
+.tag{position:relative;width:min(84vw,380px);padding:36px 20px 26px;background:var(--c);clip-path:polygon(9% 0,91% 0,100% 11%,100% 100%,0 100%,0 11%);text-align:center;color:var(--t);z-index:2}
+.tag h2{font-size:34px;margin-bottom:16px}
+.vf{width:min(92vw,720px);background:#141012;padding:8px;outline:3px solid #E6D8BE;box-shadow:0 10px 26px #000a;z-index:2}
+.vf video{width:100%;max-height:68vh;display:block}
+.pw{width:min(80vw,300px);font:700 20px Amiri;text-align:center;direction:ltr;padding:10px;margin:14px 0;border:2px solid var(--t);background:#fffaf0;color:var(--t)}
+.shake{animation:sh .5s}
+@keyframes sh{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+.sd{position:fixed;inset:0;z-index:50;pointer-events:none;transition:transform 1.2s cubic-bezier(.5,0,1,.6),opacity 1.2s}
+#ck{position:fixed;inset:0;width:100%;height:100%;z-index:60;pointer-events:none}
+#ck polyline{fill:none;stroke:#fff;stroke-width:3;stroke-dasharray:900;stroke-dashoffset:900;animation:dr .45s forwards;filter:drop-shadow(0 0 2px #000)}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.dn,.up,.env,.hb{animation:none}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<path id="lp" d="M0 0C-17-26-15-58 0-86C15-58 17-26 0 0Z" fill="#A5121E" stroke="#5E0A16" stroke-width="1.5"/>
+<ellipse id="pp" cx="0" cy="-27" rx="17" ry="31" fill="#F8CFD8" stroke="#E3A0B1" stroke-width="1.2"/>
+<symbol id="lily" viewBox="-92 -92 184 184"><g><use href="#lp"/><use href="#lp" transform="rotate(60)"/><use href="#lp" transform="rotate(120)"/><use href="#lp" transform="rotate(180)"/><use href="#lp" transform="rotate(240)"/><use href="#lp" transform="rotate(300)"/></g><g stroke="#3C0610" stroke-width="2" fill="#3C0610"><path d="M0 0L-22-34M0 0L6-42M0 0L26-30" fill="none"/><circle cx="-22" cy="-34" r="4"/><circle cx="6" cy="-42" r="4"/><circle cx="26" cy="-30" r="4"/></g></symbol>
+<symbol id="pk" viewBox="-62 -62 124 124"><g><use href="#pp"/><use href="#pp" transform="rotate(72)"/><use href="#pp" transform="rotate(144)"/><use href="#pp" transform="rotate(216)"/><use href="#pp" transform="rotate(288)"/></g><circle r="9" fill="#EE9DB0"/><circle r="4" fill="#C9677F"/></symbol>
+<symbol id="ht" viewBox="0 0 24 24"><path d="M12 21s-8.5-5.4-8.5-11.2A4.6 4.6 0 0 1 12 7.6a4.6 4.6 0 0 1 8.5 2.2C20.5 15.6 12 21 12 21z" fill="#B3202A" stroke="#F6EEDC" stroke-width="1"/></symbol>
+</defs></svg>
+<audio id="a" loop preload="auto"></audio>
+
+<section class="pg dam on" id="p0"><div class="wood"></div>
+<svg class="fl" style="left:-30px;top:-20px;width:190px;transform:rotate(-20deg)"><use href="#lily"/></svg>
+<svg class="fl" style="right:-26px;bottom:8%;width:170px;transform:rotate(30deg)"><use href="#lily"/></svg>
+<div class="paper" id="pc"><h2 style="font-size:30px">هدية إلك بس</h2><p class="hint" style="font-size:17px">اكتب كلمة السر لتفتحها</p>
+<input class="pw" id="pw" type="text" autocomplete="off" autocapitalize="off" placeholder="• • • • • •"><br><button class="bt" id="go">افتح</button><p class="hint" id="er" style="color:#B3202A;min-height:22px;margin:4px 0 0"></p></div></section>
+
+<section class="pg gin" id="p1"><div class="lace"></div><div class="lace b"></div>
+<svg class="fl" style="right:-24px;top:6%;width:140px;transform:rotate(20deg)"><use href="#pk"/></svg>
+<svg class="fl" style="left:-34px;bottom:5%;width:170px;transform:rotate(-15deg)"><use href="#lily"/></svg>
+<div class="paper" style="width:min(86vw,430px);padding:54px 20px"><h1 style="font-size:clamp(38px,12vw,60px);line-height:1.5">أحبك حذوفتي</h1><div class="hint">اضغط لتفتح هديتك ♥</div></div></section>
+
+<section class="pg dam" id="p2"><div class="wood"></div>
+<svg class="fl" style="left:-34px;top:-14px;width:200px;transform:rotate(-25deg)"><use href="#lily"/></svg>
+<svg class="fl" style="right:-30px;bottom:5%;width:180px;transform:rotate(20deg)"><use href="#lily"/></svg>
+<svg class="fl" style="right:-10px;top:4%;width:120px"><use href="#pk"/></svg>
+<div class="cap" id="cp">وصلتك رسالة<br>اضغط على الظرف</div>
+<div class="env" id="ev"><div class="seal">♥</div></div>
+<div class="paper" id="lt"><h2>حبيبي حذوفتي</h2><div class="tx"><p>اعرف اعتذاري مو مقبول ولا رح يفيد بشي، بس أنا عنجد آسفة ومتندمة كثير كثير، وبتمنى أموت ولا يصير الي صار. لو تعرف كيف أحبك، والله ما يهون علي أأذيك. أنا كنت معمية بسبب قلة فهمي، ودايماً أفرغ أمراضي فيك، بس والله مو بإيدي ولا قصدي أعمل هيك. أنا كثير أحبك وكثير أحترمك، وأنت مو أي حد، أنت مافي زيك، أقسم بالله، ولو بإيدي أعطيك روحي وقلبي.</p><p>والله أنت ما تستاهل أي شي من الي صار، وكثير ندمت. بس بتمنى تسامحني وما تشيل بخاطرك علي ولا تتعب بسببي، والله ما أتحمل أشوفك هيك، قلبي طلع من مكانه. سامحني، وأنا بوعدك ما تنعاد بإذن الله. وهاي هدية صغيرة بس يمكن تخفف عنك.. 💔</p><p style="text-align:center;font:700 26px 'Aref Ruqaa'">أحبك 💔</p></div></div>
+<button class="hb" id="h2" data-go="3" style="display:none;margin-top:14px"><svg><use href="#ht"/></svg></button></section>
+
+<section class="pg gin" id="p3"><div class="lace"></div>
+<svg class="fl" style="left:-30px;bottom:-10px;width:130px;z-index:3"><use href="#pk"/></svg>
+<div class="paper" style="padding:10px 30px;outline-offset:-5px;z-index:4"><h2 style="font-size:26px">هدول إلك، ذكرياتنا</h2></div>
+<div class="strips" id="st"></div>
+<button class="hb" data-go="4"><svg><use href="#ht"/></svg></button></section>
+
+<section class="pg dam" id="p4">
+<svg class="fl" style="left:-20px;top:3%;width:150px;transform:rotate(-10deg)"><use href="#pk"/></svg>
+<svg class="fl" style="right:-24px;bottom:6%;width:160px"><use href="#pk"/></svg>
+<svg class="fl" style="left:-40px;bottom:-14px;width:170px;transform:rotate(25deg)"><use href="#lily"/></svg>
+<div class="rope"></div><div class="tag" id="tg"><h2>سامحتني؟</h2><button class="bt" id="yes">نعم</button><button class="bt" id="no">لا</button></div></section>
+
+<section class="pg dam" id="p5"><div class="wood"></div>
+<svg class="fl" style="left:-30px;top:-10px;width:170px;transform:rotate(-20deg)"><use href="#lily"/></svg>
+<svg class="fl" style="right:-14px;bottom:6%;width:150px"><use href="#pk"/></svg>
+<div class="vf"><video id="v" playsinline controls></video></div></section>
+
+<svg id="ck" viewBox="0 0 100 100" preserveAspectRatio="none" style="display:none"></svg>
+<script>
+const F="frame.png",S="song.m4a",V="vid.mp4",PH=["ph/p1.jpg", "ph/p2.jpg", "ph/p3.jpg", "ph/p4.jpg", "ph/p5.jpg", "ph/p6.jpg", "ph/p7.jpg", "ph/p8.jpg", "ph/p9.jpg", "ph/p10.jpg", "ph/p11.jpg", "ph/p12.jpg"],PWD="2007_22_2";
+const $=s=>document.querySelector(s),pg=[...document.querySelectorAll('.pg')],A=$('#a'),v=$('#v');let cur=0,busy=0;
+A.src=S;v.src=V;v.preload="metadata";
+function go(n){pg[cur].classList.remove('on');pg[n].classList.add('on');cur=n;if(n==5){A.pause();v.currentTime=0;v.play().catch(()=>{})}else if(A.paused&&cur>0)A.play().catch(()=>{})}
+function open(){if($('#pw').value.trim()===PWD){A.play().catch(()=>{});go(1)}else{$('#er').textContent='كلمة السر مو صح، جرب مرة ثانية';$('#pc').classList.remove('shake');void $('#pc').offsetWidth;$('#pc').classList.add('shake')}}
+$('#go').onclick=open;$('#pw').onkeydown=e=>{if(e.key==='Enter')open()};
+$('#p1').onclick=()=>go(2);
+$('#ev').onclick=()=>{$('#ev').style.display='none';$('#cp').style.display='none';$('#lt').classList.add('on');setTimeout(()=>$('#h2').style.display='block',1500)};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go));
+$('#yes').onclick=()=>go(5);
+function reel(el,list,cls){const n=list.length,p=27.42,h=25.6,r=document.createElement('div');r.className='reel '+cls;r.style.height=2*n*p+'%';r.style.animationDuration=n*4+'s';[...list,...list].forEach((s,i)=>{const d=new Image();d.src=s;d.style.cssText='top:'+i*100/(2*n)+'%;height:'+h*100/(2*n*p)+'%';r.append(d)});el.append(r)}
+[['l','dn',PH],['r','up',PH.slice(6).concat(PH.slice(0,6))]].forEach(([k,c,l])=>{const s=document.createElement('div');s.className='strip '+k;s.innerHTML='<div class="clip"></div><img class="fr" alt="">';s.querySelector('.fr').src=F;reel(s.firstChild,l,c);$('#st').append(s)});
+const sh=[[[0,0],[48,0],[36,38],[0,52]],[[48,0],[100,0],[100,40],[64,30],[36,38]],[[100,40],[100,100],[55,100],[52,68],[64,30]],[[0,100],[0,52],[36,38],[52,68],[55,100]],[[36,38],[64,30],[52,68]]];
+$('#no').onclick=()=>{if(busy)return;busy=1;const p=pg[4],ck=$('#ck');p.classList.add('shake');
+ck.style.display='block';ck.innerHTML=['48,0 36,38 0,52','36,38 52,68 55,100','36,38 64,30 100,40','64,30 52,68'].map(q=>'<polyline points="'+q+'"/>').join('');
+setTimeout(()=>{p.classList.remove('shake');const sd=sh.map((pts,i)=>{const c=p.cloneNode(true);c.removeAttribute('id');c.className='pg on dam sd';c.style.clipPath='polygon('+pts.map(a=>a[0]+'% '+a[1]+'%').join(',')+')';document.body.append(c);return c});
+p.style.visibility='hidden';ck.style.display='none';
+requestAnimationFrame(()=>sd.forEach((c,i)=>{c.style.transform='translate('+(i%2?1:-1)*(20+i*15)+'px,'+(110+i*20)+'vh) rotate('+(i%2?1:-1)*(14+i*6)+'deg)';c.style.opacity='.2'}));
+setTimeout(()=>{sd.forEach(c=>c.remove());p.style.visibility='';busy=0;go(1)},1300)},1000)};
+</script></body></html>
