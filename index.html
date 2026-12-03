@@ -102,7 +102,7 @@ h1,h2{font-family:'Aref Ruqaa',serif;margin:0;font-weight:700}
 
 <svg id="ck" viewBox="0 0 100 100" preserveAspectRatio="none" style="display:none"></svg>
 <script>
-const F="frame.png",S="song.m4a",V="vid.mp4",PH=["ph/p1.jpg", "ph/p2.jpg", "ph/p3.jpg", "ph/p4.jpg", "ph/p5.jpg", "ph/p6.jpg", "ph/p7.jpg", "ph/p8.jpg", "ph/p9.jpg", "ph/p10.jpg", "ph/p11.jpg", "ph/p12.jpg"],PWD="2007_22_2";
+const F="frame.png",S="song.m4a",V="vid.mp4",PH=["p1.jpg", "p2.jpg", "p3.jpg", "p4.jpg", "p5.jpg", "p6.jpg", "p7.jpg", "p8.jpg", "p9.jpg", "p10.jpg", "p11.jpg", "p12.jpg"],PWD="2007_22_2";
 const $=s=>document.querySelector(s),pg=[...document.querySelectorAll('.pg')],A=$('#a'),v=$('#v');let cur=0,busy=0;
 A.src=S;v.src=V;v.preload="metadata";
 function go(n){pg[cur].classList.remove('on');pg[n].classList.add('on');cur=n;if(n==5){A.pause();v.currentTime=0;v.play().catch(()=>{})}else if(A.paused&&cur>0)A.play().catch(()=>{})}
